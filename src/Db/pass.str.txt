@@ -1,0 +1,3 @@
+mongodb+srv://prashant:5ebDsfHk64W1umYx@cluster0.nuer57c.mongodb.net/
+
+5ebDsfHk64W1umYx
